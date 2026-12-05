@@ -1,0 +1,212 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#080611">
+<title>برای فاطمه</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;600;700;800&display=swap');
+:root{--bg:#080611;--pink:#ff77b7;--rose:#ffb6d5;--gold:#f7d995;--white:#fff8fc;--muted:#d7c6d5}
+*{box-sizing:border-box}
+html,body{margin:0;min-height:100%;background:var(--bg);color:var(--white);font-family:Vazirmatn,Tahoma,sans-serif;overflow-x:hidden}
+body{background:radial-gradient(ellipse at 50% 20%,#26122f 0%,#100b1d 42%,#06050d 100%)}
+button{font:inherit;cursor:pointer}
+#stars{position:fixed;inset:0;pointer-events:none;z-index:0;overflow:hidden}
+.star{position:absolute;width:2px;height:2px;border-radius:50%;background:#fff;opacity:.35;box-shadow:0 0 8px 2px #ffd8f0;animation:twinkle 3s ease-in-out infinite alternate}
+@keyframes twinkle{to{opacity:1;transform:scale(1.8)}}
+.glow{position:fixed;width:45vw;height:45vw;max-width:550px;max-height:550px;border-radius:50%;filter:blur(90px);opacity:.13;pointer-events:none;background:#c52c8b;z-index:0;animation:float 12s ease-in-out infinite alternate}
+.glow.one{top:-15%;right:-10%}.glow.two{bottom:-25%;left:-12%;background:#6252d9;animation-delay:-5s}
+@keyframes float{to{transform:translate(35px,45px) scale(1.15)}}
+main{position:relative;z-index:1}
+.page{min-height:100svh;padding:38px 22px 55px;display:none;align-items:center;justify-content:center;text-align:center;position:relative;isolation:isolate}
+.page.active{display:flex;animation:pageIn .9s cubic-bezier(.2,.8,.2,1) both}
+.page.active#p0{animation:curtainIn 1.15s cubic-bezier(.16,1,.3,1) both}
+.page.active#p1{animation:letterSceneIn 1.1s cubic-bezier(.2,.8,.2,1) both}
+.page.active#p2{animation:softUnfold 1.15s cubic-bezier(.2,.8,.2,1) both}
+.page.active#p3{animation:heartPortal 1.2s cubic-bezier(.16,1,.3,1) both}
+.page.active#p4{animation:dimensionIn 1.2s cubic-bezier(.2,.8,.2,1) both}
+.page.active#p5{animation:starlightIn 1.35s cubic-bezier(.16,1,.3,1) both}
+.page.active#p6{animation:grandFinale 1.4s cubic-bezier(.16,1,.3,1) both}
+@keyframes curtainIn{0%{opacity:0;clip-path:inset(0 50% 0 50%);filter:blur(12px)}65%{clip-path:inset(0 0 0 0)}100%{opacity:1;filter:none}}
+@keyframes letterSceneIn{0%{opacity:0;transform:translateY(70px) rotateX(18deg) scale(.9);filter:blur(8px)}70%{transform:translateY(-8px) rotateX(-2deg) scale(1.015)}100%{opacity:1;transform:none;filter:none}}
+@keyframes softUnfold{0%{opacity:0;transform:scaleY(.08) rotateX(25deg);transform-origin:top;filter:blur(10px)}70%{transform:scaleY(1.04)}100%{opacity:1;transform:scaleY(1);filter:none}}
+@keyframes heartPortal{0%{opacity:0;transform:scale(.35) rotate(-12deg);filter:blur(16px)}60%{opacity:1;transform:scale(1.04) rotate(2deg)}100%{transform:scale(1) rotate(0);filter:none}}
+@keyframes dimensionIn{0%{opacity:0;transform:translateZ(-500px) rotateY(25deg) scale(.7);filter:blur(12px)}100%{opacity:1;transform:none;filter:none}}
+@keyframes starlightIn{0%{opacity:0;transform:translateY(35px) scale(.75);filter:brightness(3) blur(14px)}55%{opacity:1;transform:translateY(-6px) scale(1.03)}100%{transform:none;filter:none}}
+@keyframes grandFinale{0%{opacity:0;transform:scale(1.25);filter:blur(16px) brightness(2)}55%{opacity:1;transform:scale(.98)}100%{transform:scale(1);filter:none}}
+@keyframes pageIn{from{opacity:0;transform:translateY(28px) scale(.985);filter:blur(8px)}to{opacity:1;transform:none;filter:blur(0)}}
+.inner{width:min(900px,100%);margin:auto}
+.eyebrow{color:var(--gold);font-size:.88rem;letter-spacing:.04em;margin-bottom:18px}
+h1,h2,p{margin-top:0}
+h1{font-size:clamp(2rem,6vw,4.5rem);line-height:1.45;font-weight:700;text-shadow:0 0 35px #ff7cba55}
+h2{font-size:clamp(1.7rem,4.5vw,3rem);line-height:1.5}
+p{font-size:clamp(1rem,2.3vw,1.25rem);line-height:2.25;color:var(--muted)}
+.small{font-size:.95rem;color:#d6b9d0}
+.primary,.ghost{border:1px solid #ffb6d566;border-radius:999px;padding:13px 27px;color:white;background:linear-gradient(120deg,#d93d8d,#7e3b9d);box-shadow:0 8px 35px #d93d8d35;transition:.3s}
+.primary:hover,.ghost:hover{transform:translateY(-3px);box-shadow:0 12px 40px #d93d8d66}
+.ghost{background:#ffffff0b;border-color:#ffffff35;box-shadow:none}
+.actions{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-top:28px}
+.intro{max-width:720px;margin:auto}
+.envelope-wrap{perspective:1000px;margin:40px auto 20px;width:min(300px,78vw);height:210px;position:relative;cursor:pointer;filter:drop-shadow(0 22px 30px #0008)}
+.envelope{position:absolute;inset:0;transform-style:preserve-3d}
+.env-back{position:absolute;inset:0;background:linear-gradient(145deg,#8f356d,#4b245f);border-radius:12px}
+.letter{position:absolute;left:8%;width:84%;height:88%;bottom:4%;border-radius:8px;background:linear-gradient(145deg,#fff7fa,#f8dce9);color:#73365a;padding:22px 15px;display:flex;align-items:center;justify-content:center;font-size:1.05rem;line-height:1.9;box-shadow:0 4px 18px #0004;transition:transform 1.1s cubic-bezier(.2,.8,.2,1),bottom 1.1s;z-index:2}
+.env-front{position:absolute;inset:0;background:linear-gradient(145deg,#c75a96,#853b7c);clip-path:polygon(0 0,50% 55%,100% 0,100% 100%,0 100%);border-radius:0 0 12px 12px;z-index:3}
+.env-flap{position:absolute;inset:0;background:linear-gradient(145deg,#e88db9,#a54d91);clip-path:polygon(0 0,100% 0,50% 58%);transform-origin:top;transition:transform .8s;z-index:4;filter:drop-shadow(0 4px 4px #4a174b55)}
+.envelope.open .env-flap{transform:rotateX(180deg);z-index:1}
+.envelope.open .letter{transform:translateY(-125px);bottom:0}
+.seal{position:absolute;z-index:5;left:calc(50% - 22px);top:88px;width:44px;height:44px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#ffe6a8,#bd7c3d 70%);display:grid;place-items:center;color:#7c315a;font-size:22px;box-shadow:0 3px 12px #54204488;transition:.4s}
+.envelope.open .seal{opacity:0;transform:scale(.3)}
+.hint{color:#e8b6d1;font-size:.9rem}
+.letter-card{max-width:740px;margin:20px auto;padding:clamp(24px,5vw,48px);border:1px solid #ffb6d533;border-radius:26px;background:linear-gradient(145deg,#ffffff12,#ffffff05);box-shadow:0 20px 80px #0005;backdrop-filter:blur(12px);text-align:right}
+.letter-card p{color:#f4dce9}
+.signature{color:var(--gold);font-size:1.2rem;margin-top:25px}
+.heart-stage{height:340px;display:grid;place-items:center;perspective:900px}
+.heart{width:130px;height:130px;position:relative;transform:rotate(-45deg);background:linear-gradient(145deg,#ffb2d2,#e33183 60%,#8c1d68);filter:drop-shadow(0 0 25px #ff4d9c99);animation:heartbeat 2.1s ease-in-out infinite;transform-style:preserve-3d}
+.heart:before,.heart:after{content:"";position:absolute;width:130px;height:130px;border-radius:50%;background:inherit}
+.heart:before{top:-65px;left:0}.heart:after{left:65px;top:0}
+@keyframes heartbeat{0%,100%{transform:rotate(-45deg) scale(1)}15%{transform:rotate(-45deg) scale(1.12)}30%{transform:rotate(-45deg) scale(1)}45%{transform:rotate(-45deg) scale(1.08)}}
+.orbit{position:absolute;width:260px;height:260px;border:1px solid #ffacd455;border-radius:50%;transform:rotateX(68deg);animation:spin 12s linear infinite}
+.orbit:after{content:"✦";position:absolute;top:0;left:50%;color:#ffe4a8;text-shadow:0 0 15px #ffd98a}
+@keyframes spin{to{transform:rotateX(68deg) rotateZ(360deg)}}
+.scene{height:300px;position:relative;display:grid;place-items:center;perspective:900px;margin:10px auto 25px}
+.cube{width:145px;height:145px;position:relative;transform-style:preserve-3d;animation:rotateCube 14s linear infinite}
+.face{position:absolute;inset:0;border:1px solid #ffc2df99;background:linear-gradient(135deg,#d34c92aa,#6c3a9aaa);box-shadow:inset 0 0 35px #fff2,0 0 25px #df5caa33;display:grid;place-items:center;font-size:2.5rem;backdrop-filter:blur(3px)}
+.f1{transform:translateZ(72px)}.f2{transform:rotateY(180deg) translateZ(72px)}.f3{transform:rotateY(90deg) translateZ(72px)}.f4{transform:rotateY(-90deg) translateZ(72px)}.f5{transform:rotateX(90deg) translateZ(72px)}.f6{transform:rotateX(-90deg) translateZ(72px)}
+@keyframes rotateCube{to{transform:rotateX(360deg) rotateY(720deg)}}
+.memory-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:14px;margin:30px 0}
+.memory{padding:22px 16px;border:1px solid #ffc1dc33;border-radius:20px;background:linear-gradient(145deg,#ffffff12,#ffffff05);min-height:145px;display:flex;flex-direction:column;justify-content:center;gap:8px;transition:.35s}
+.memory:hover{transform:translateY(-6px) rotateX(3deg);background:#ffffff18}
+.memory b{color:#ffd7e9;font-size:1.08rem}.memory span{color:#d7c1d2;line-height:1.9;font-size:.92rem}
+.secret-star{display:inline-grid;place-items:center;width:58px;height:58px;border-radius:50%;border:1px solid #ffe4a877;background:#ffe4a811;color:#ffe5a3;font-size:1.7rem;box-shadow:0 0 35px #ffe4a833;animation:twinkle 2s infinite alternate}
+.secret{max-height:0;overflow:hidden;opacity:0;transition:all 1s ease;margin:0 auto;max-width:650px}
+.secret.show{max-height:300px;opacity:1;margin-top:24px}
+.secret p{color:#ffe5bc}
+.final-line{font-size:clamp(1.5rem,4vw,2.6rem);color:#ffe1ee;line-height:1.9;text-shadow:0 0 28px #ff8dbd66}
+.footer{position:absolute;bottom:15px;right:0;left:0;color:#9e8198;font-size:.75rem}
+.progress{position:fixed;top:0;right:0;height:2px;background:linear-gradient(90deg,#ffe4a8,#ff70b2);width:0;z-index:10;transition:width .5s}
+
+/* کارت‌های خاطره: با لمس، پیام پشت کارت نمایان می‌شود */
+.flip-card{font-family:inherit;color:inherit;text-align:center;cursor:pointer;perspective:700px;position:relative;overflow:visible;min-height:155px}
+.flip-card .card-front,.flip-card .card-back{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;padding:20px;backface-visibility:hidden;border-radius:20px;transition:transform .75s cubic-bezier(.2,.8,.2,1)}
+.flip-card .card-front{background:linear-gradient(145deg,#ffffff12,#ffffff04)}
+.flip-card .card-front span{font-size:.85rem;color:#cdb4c9}
+.flip-card .card-back{background:linear-gradient(145deg,#9d3e7d,#51316f);color:#fff0f8;line-height:2;transform:rotateY(180deg);box-shadow:0 12px 35px #d93d8d35}
+.flip-card.flipped .card-front{transform:rotateY(180deg)}
+.flip-card.flipped .card-back{transform:rotateY(0)}
+/* کیک تولد با لایه‌های سه‌بعدی و شعله‌های زنده */
+.cake-scene{height:285px;position:relative;display:grid;place-items:center;perspective:900px;margin:5px auto 18px}
+.cake{position:relative;width:210px;height:170px;transform-style:preserve-3d;animation:cakeFloat 4s ease-in-out infinite}
+.cake-glow{position:absolute;width:250px;height:140px;border-radius:50%;background:#ff72b5;filter:blur(65px);opacity:.2}
+.cake-body{position:absolute;left:15px;right:15px;bottom:22px;height:105px;border-radius:12px 12px 25px 25px;background:linear-gradient(90deg,#8e3b75,#e88bb7 45%,#a94b87);box-shadow:inset 12px 0 18px #fff2,inset -12px 0 18px #4c164c66,0 18px 30px #0006}
+.icing{position:absolute;left:0;right:0;top:-8px;height:28px;border-radius:50%;background:linear-gradient(90deg,#ffe6ef,#fff9fc 45%,#f6bad6);box-shadow:0 5px 9px #65214c66}
+.icing:after{content:"";position:absolute;left:18px;right:18px;top:13px;height:20px;background:radial-gradient(ellipse at 50% 0,#fff6fa 0 45%,transparent 48%);background-size:35px 20px}
+.cake-top{position:absolute;z-index:2;left:15px;right:15px;top:0;height:35px;border-radius:50%;background:linear-gradient(135deg,#fff1f7,#e9a7c7);transform:translateZ(2px);box-shadow:0 5px 12px #51183e55}
+.candle{position:absolute;bottom:18px;width:9px;height:37px;border-radius:4px;background:repeating-linear-gradient(135deg,#fff4d8 0 5px,#df6d9d 5px 9px);box-shadow:0 0 7px #fff7}
+.c1{left:28%}.c2{left:48%;height:46px}.c3{left:68%}
+.candle:before{content:"";position:absolute;width:13px;height:19px;left:-2px;top:-22px;border-radius:60% 40% 60% 40%;background:radial-gradient(ellipse at 50% 70%,#fff8c7 0 18%,#ffb44d 45%,#ff6c7d 75%,transparent 78%);filter:drop-shadow(0 0 8px #ffc45b);animation:flame 1s ease-in-out infinite alternate}
+.berry{position:absolute;color:#ffdeeb;font-style:normal;text-shadow:0 0 8px #fff8;font-size:17px}.b1{left:25%;top:43px}.b2{left:48%;top:61px}.b3{left:70%;top:42px}
+.cake-plate{position:absolute;bottom:8px;left:0;right:0;margin:auto;width:235px;height:24px;border-radius:50%;background:linear-gradient(180deg,#ffe6f1,#a85a8d 55%,#5a2a60);box-shadow:0 12px 25px #0008}
+.cake-spark{position:absolute;color:#ffe5a7;text-shadow:0 0 15px #ffd36d;animation:sparkle 2s ease-in-out infinite alternate}
+.s1{top:35px;left:18%}.s2{right:18%;top:75px;animation-delay:.7s}.s3{right:27%;bottom:25px;animation-delay:1.2s}
+@keyframes cakeFloat{0%,100%{transform:translateY(0) rotateY(-7deg)}50%{transform:translateY(-9px) rotateY(7deg)}}
+@keyframes flame{to{transform:scale(.8) rotate(7deg);filter:drop-shadow(0 0 13px #ffc45b)}}
+@keyframes sparkle{from{opacity:.35;transform:scale(.7) rotate(0)}to{opacity:1;transform:scale(1.35) rotate(25deg)}}
+
+@media(max-width:520px){.page{padding:30px 18px 65px}.heart-stage{height:280px}.envelope-wrap{height:185px}.envelope.open .letter{transform:translateY(-110px)}.scene{height:250px}}
+</style>
+</head>
+<body>
+<div id="stars"></div><div class="glow one"></div><div class="glow two"></div><div class="progress" id="progress"></div>
+<main>
+<section class="page active" id="p0">
+ <div class="inner intro">
+  <div class="eyebrow">یک شب خاص، برای یک آدم خاص</div>
+  <h1>فاطمه، یه نفر هست که برای تو یه دنیا حرف داره...</h1>
+  <p>این چند لحظه رو فقط برای خودت نگه دار.<br>آروم بیا جلو؛ یه چیز قشنگ منتظرته.</p>
+  <button class="primary" onclick="go(1)">شروع قصه</button>
+ </div>
+</section>
+<section class="page" id="p1">
+ <div class="inner">
+  <div class="eyebrow">یک نامه که فقط برای تو نوشته شده</div>
+  <h2>اول، این پاکت رو باز کن...</h2>
+  <div class="envelope-wrap" onclick="openEnvelope()" aria-label="باز کردن نامه">
+   <div class="envelope" id="envelope"><div class="env-back"></div><div class="letter">برای فاطمه،<br>با تمام دوست‌داشتنی‌ترین حس‌های دنیا...</div><div class="env-front"></div><div class="env-flap"></div><div class="seal">♥</div></div>
+  </div>
+  <div class="hint" id="envHint">روی پاکت بزن تا نامه باز بشه</div>
+  <div class="actions"><button class="primary" id="letterNext" style="display:none" onclick="go(2)">خوندن ادامه نامه</button></div>
+ </div>
+</section>
+<section class="page" id="p2">
+ <div class="inner">
+  <div class="eyebrow">چند خط از ته دل</div><h2>فاطمه‌ی عزیزم...</h2>
+  <div class="letter-card">
+   <p>امروز فقط روز تولد تو نیست؛ روزیه که دنیا بهونه‌ای پیدا کرد تا یکی از قشنگ‌ترین آدم‌هاش رو به خودش هدیه بده.</p>
+   <p>شاید همیشه نتونم اون‌طوری که دلم می‌خواد کنارت باشم، اما بدون که بودنت برای من از اون اتفاق‌هاییه که هر روز بابتش خوشحالم. تو با خنده‌هات، با حرف‌هات و حتی با همون لحظه‌های ساده، روزهای معمولی رو قشنگ‌تر می‌کنی.</p>
+   <p>آرزو می‌کنم امسال، دلت بیشتر از همیشه آروم باشه؛ به چیزهایی که دوست داری برسی، از ته دل بخندی و هر روز دلیل تازه‌ای برای خوشحال بودن پیدا کنی.</p>
+   <p>تولدت مبارک؛ امیدوارم همیشه همون‌قدر که لایقشی، عشق و شادی نصیبت بشه.</p>
+   <div class="signature">با کلی عشق، از طرف من ♥</div>
+  </div>
+  <button class="primary" onclick="go(3)">یه قلب برای تو</button>
+ </div>
+</section>
+<section class="page" id="p3">
+ <div class="inner">
+  <div class="eyebrow">برای تو، از ته قلبم</div><h2>بعضی آدم‌ها خودشون شبیه معجزه‌ان...</h2>
+  <div class="heart-stage"><div class="orbit"></div><div class="heart"></div></div>
+  <p>و تو یکی از قشنگ‌ترین اتفاق‌های زندگی منی.</p>
+  <button class="primary" onclick="go(4)">بریم به دنیای خاطره‌ها</button>
+ </div>
+</section>
+<section class="page" id="p4">
+ <div class="inner">
+  <div class="eyebrow">یه دنیای کوچیک، با حس‌های بزرگ</div><h2>قشنگیِ ماجرا به همین جزئیاته</h2>
+  <div class="scene"><div class="cube"><div class="face f1">♥</div><div class="face f2">✦</div><div class="face f3">🌙</div><div class="face f4">♡</div><div class="face f5">✨</div><div class="face f6">🌸</div></div></div>
+  <div class="memory-grid">
+   <button class="memory flip-card" onclick="this.classList.toggle('flipped')"><span class="card-front"><b>از زرند تا میناب</b><span>برای دیدن پیام پشت این کارت لمسش کن</span></span><span class="card-back">هر مسیری وقتی به تو فکر کنم، کوتاه‌تر می‌شه. ♥</span></button>
+   <button class="memory flip-card" onclick="this.classList.toggle('flipped')"><span class="card-front"><b>بندرعباس</b><span>یه خاطره‌ی مشترک در انتظارمونه...</span></span><span class="card-back">شهری که برای هر دومون می‌تونه پر از اتفاق‌های قشنگ باشه.</span></button>
+   <button class="memory flip-card" onclick="this.classList.toggle('flipped')"><span class="card-front"><b>لحظه‌های ساده</b><span>یه راز کوچیک پشت این کارت هست</span></span><span class="card-back">گاهی ساده‌ترین لحظه‌ها، موندگارترین خاطره‌ها می‌شن.</span></button>
+  </div>
+  <p>امیدوارم فصل‌های بعدی قصه‌مون پر از خنده، دیدار و خاطره‌های تازه باشه.</p>
+  <button class="primary" onclick="go(5)">یه ستاره‌ی مخفی هست...</button>
+ </div>
+</section>
+<section class="page" id="p5">
+ <div class="inner">
+  <div class="eyebrow">یه راز کوچولو</div><h2>این ستاره رو لمس کن...</h2>
+  <button class="secret-star" onclick="revealSecret()" aria-label="آشکار کردن پیام مخفی">✦</button>
+  <div class="secret" id="secret">
+   <p>یه قرار قشنگ توی راهه...<br><strong style="color:#fff0c8;font-size:1.45rem">۱۹ آذر</strong><br>امیدوارم این روز برامون شروع یه خاطره‌ی فراموش‌نشدنی باشه. ♥</p>
+  </div>
+  <div class="actions"><button class="ghost" onclick="go(4)">برگشت</button><button class="primary" onclick="go(6)">آخر قصه...</button></div>
+ </div>
+</section>
+<section class="page" id="p6">
+ <div class="inner">
+  <div class="eyebrow">تولدت مبارک، فاطمه</div>
+  <div class="cake-scene" aria-label="کیک تولد سه‌بعدی">
+   <div class="cake-glow"></div><div class="cake">
+    <div class="cake-top"><span class="candle c1"></span><span class="candle c2"></span><span class="candle c3"></span></div>
+    <div class="cake-body"><i class="icing"></i><i class="berry b1">♥</i><i class="berry b2">♥</i><i class="berry b3">♥</i></div>
+    <div class="cake-plate"></div>
+   </div>
+   <div class="cake-spark s1">✦</div><div class="cake-spark s2">✧</div><div class="cake-spark s3">✦</div>
+  </div>
+  <div class="final-line">این تازه شروع خاطرات قشنگ‌تر ماست...</div>
+  <p>امیدوارم همیشه بخندی؛<br>همین‌قدر قشنگ، همین‌قدر خودت.</p>
+  <div class="actions"><button class="primary" onclick="go(0)">از اول، با عشق</button></div>
+ </div>
+ <div class="footer">ساخته‌شده با عشق، فقط برای تو</div>
+</section>
+</main>
+<script>
+const total=7;let current=0;
+const stars=document.getElementById('stars');
+for(let i=0;i<95;i++){const s=document.createElement('i');s.className='star';s.style.left=Math.random()*100+'%';s.style.top=Math.random()*100+'%';s.style.animationDelay=(Math.random()*4)+'s';s.style.animationDuration=(2+Math.random()*4)+'s';s.style.opacity=.15+Math.random()*.6;stars.appendChild(s)}
+function go(n){document.getElementById('p'+current).classList.remove('active');current=n;const nextPage=document.getElementById('p'+current);void nextPage.offsetWidth;nextPage.classList.add('active');document.getElementById('progress').style.width=((n+1)/total*100)+'%';window.scrollTo({top:0,behavior:'smooth'})}
+function openEnvelope(){const e=document.getElementById('envelope');if(!e.classList.contains('open')){e.classList.add('open');document.getElementById('envHint').textContent='نامه‌ات باز شد...';setTimeout(()=>document.getElementById('letterNext').style.display='inline-block',900)}}
+function revealSecret(){document.getElementById('secret').classList.add('show')}
+</script>
+</body></html>
